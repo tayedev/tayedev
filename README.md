@@ -1,7 +1,7 @@
 ### Hey, I'm Taye 👋
 
-I build software, these days at a B2B SaaS startup.
+I used to be a software engineer. Now I'm a builder at a B2B SaaS startup.
 I write about what actually happens when a team tries to ride the AI wave:
 what works, what breaks, and who ends up owning the code.
 
-📝 Blog: [Half-Built Things](https://tayedev.github.io)
+📝 Blog: [Loose Ends](https://tayedev.github.io)
